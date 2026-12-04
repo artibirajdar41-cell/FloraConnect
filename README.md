@@ -49,7 +49,7 @@ FloraConnect/
 
 ## Screenshots
 
-_Add 3 to 4 screenshots here (home page, product page, cart, admin panel)._
+
 
 ## Credits
 
