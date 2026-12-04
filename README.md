@@ -1,5 +1,4 @@
 # FloraConnect
-# FloraConnect
 
 A web-based nursery platform where customers can search for plants, view product information and buy online, and admins can manage the store.
 
